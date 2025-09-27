@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "../ctd"
+		},
+		{
+			"path": "../day02"
+		},
+		{
+			"path": "../react-projects/day04-ctd-lesson-app"
+		},
+		{
+			"path": "../react-projects/day06-ctd-lesson-app"
+		},
+		{
+			"path": "../react-projects/day07-ctd-lesson-app"
+		},
+		{
+			"path": "../react-projects/day09-ctd-lesson-app"
+		},
+		{
+			"path": "../react-projects/day11-ctd-lesson-app"
+		}
+	],
+	"settings": {}
+}
